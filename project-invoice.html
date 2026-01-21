@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Invoice Generator — Project</title>
+  <link rel="stylesheet" href="styling.css">
+</head>
+<body class="project-page">
+  <main class="container">
+    <div class="download-wrap">
+      <div>
+        <h2 class="section-title">Invoice Generator</h2>
+        <p class="muted">Automated invoice generator with PDF export and client management.</p>
+        <p style="margin-top:24px;">
+          <a href="assets/pdf/Portfolio AbdulRehman - Copy - Copy.pdf" download class="download-btn">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16l4-5h-3V4h-2v7H8l4 5zM4 18v2h16v-2H4z"/></svg></span>
+            Download Project PDF
+          </a>
+        </p>
+        <p style="margin-top:18px;"><a href="project.html" class="btn">Back</a></p>
+      </div>
+    </div>
+  </main>
+</body>
+<script>
+  (function(){
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if (e.isIntersecting) { e.target.classList.add('fade-in'); io.unobserve(e.target); }
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.section-title, .download-wrap').forEach(el=>{ el.classList.add('fade-on-scroll'); io.observe(el); });
+  })();
+</script>
+</html>
